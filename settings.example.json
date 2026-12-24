@@ -1,0 +1,73 @@
+[
+	{
+		"name": "FreeLLMAPI",
+		"vendor": "customendpoint",
+		"apiKey": "${input:chat.lm.secret.freellmapi}",
+		"apiType": "chat-completions",
+		"models": [
+			{
+				"id": "auto:smart",
+				"name": "Lead Team",
+				"url": "http://localhost:3001/v1/chat/completions",
+				"toolCalling": true,
+				"vision": false,
+				"maxInputTokens": 128000,
+				"maxOutputTokens": 16000
+			},
+			{
+				"id": "auto:balanced",
+				"name": "Dev Team",
+				"url": "http://localhost:3001/v1/chat/completions",
+				"toolCalling": true,
+				"vision": false,
+				"maxInputTokens": 128000,
+				"maxOutputTokens": 16000
+			},
+			{
+				"id": "auto:fast",
+				"name": "UX/UI Team",
+				"url": "http://localhost:3001/v1/chat/completions",
+				"toolCalling": true,
+				"vision": true,
+				"maxInputTokens": 128000,
+				"maxOutputTokens": 16000
+			},
+			{
+				"id": "auto:smartest",
+				"name": "Security Team",
+				"url": "http://localhost:3001/v1/chat/completions",
+				"toolCalling": true,
+				"vision": false,
+				"maxInputTokens": 128000,
+				"maxOutputTokens": 16000
+			},
+			{
+				"id": "auto:intelligence",
+				"name": "DB & Architect Team",
+				"url": "http://localhost:3001/v1/chat/completions",
+				"toolCalling": true,
+				"vision": false,
+				"maxInputTokens": 128000,
+				"maxOutputTokens": 16000
+			},
+			{
+				"id": "auto:reliable",
+				"name": "QA & Test Team",
+				"url": "http://localhost:3001/v1/chat/completions",
+				"toolCalling": true,
+				"vision": false,
+				"maxInputTokens": 128000,
+				"maxOutputTokens": 16000
+			},
+			{
+				"id": "auto:reliability",
+				"name": "Code Review Team",
+				"url": "http://localhost:3001/v1/chat/completions",
+				"toolCalling": true,
+				"vision": false,
+				"maxInputTokens": 128000,
+				"maxOutputTokens": 16000
+			}
+		]
+	}
+]
